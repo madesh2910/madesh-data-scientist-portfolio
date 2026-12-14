@@ -39,7 +39,7 @@ const projects = [
   {
   title: 'SecondHand Marketplace',
   category: 'Full Stack Web Development',
-  number: '02',
+  number: '04',
   description: 'An end-to-end secondhand marketplace web application that enables users to buy and sell pre-owned products, featuring user authentication, product listings, image uploads, advanced search and filtering, product details, user profiles, and secure online payments through Razorpay.',
   tech: ['Python', 'Flask', 'React', 'JavaScript', 'MySQL', 'SQLAlchemy', 'HTML', 'CSS', 'Razorpay', 'REST API'],
   github: 'https://github.com/madesh2910/secondhandmarket',
