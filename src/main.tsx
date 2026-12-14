@@ -36,6 +36,15 @@ const projects = [
     github: 'https://github.com/madesh2910/Intelligent-PDF-QA',
     demo: 'https://intelligent-pdf-app-6sfpy892guww9e76shwhqt.streamlit.app/',
   },
+  {
+  title: 'SecondHand Marketplace',
+  category: 'Full Stack Web Development',
+  number: '02',
+  description: 'An end-to-end secondhand marketplace web application that enables users to buy and sell pre-owned products, featuring user authentication, product listings, image uploads, advanced search and filtering, product details, user profiles, and secure online payments through Razorpay.',
+  tech: ['Python', 'Flask', 'React', 'JavaScript', 'MySQL', 'SQLAlchemy', 'HTML', 'CSS', 'Razorpay', 'REST API'],
+  github: 'https://github.com/madesh2910/secondhandmarket',
+  demo: 'https://secondhandmarket-frontend-three.vercel.app/',
+  },
 ];
 
 const skills = {
